@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.2.2](https://github.com/flakeyard/atom-data-formats/compare/v0.2.1...v0.2.2) (2026-12-02)
+
+
+### Bug Fixes
+
+* update biome config and dev flake for nixos-26.11 ([#48](https://github.com/flakeyard/atom-data-formats/issues/48)) ([94206d8](https://github.com/flakeyard/atom-data-formats/commit/94206d8385e2d28b67bce9733feeec1718c06540))
+
 ## [0.2.1](https://github.com/flakeyard/atom-data-formats/compare/v0.2.0...v0.2.1) (2026-11-19)
 
 
