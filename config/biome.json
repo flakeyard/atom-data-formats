@@ -23,19 +23,30 @@
   "linter": {
     "enabled": true,
     "rules": {
-      "recommended": true,
+      "preset": "recommended",
+      "style": {
+        "noTopLevelLiterals": "off"
+      },
       "suspicious": {
         "noBiomeFirstException": "error",
         "noDuplicateDependencies": "off",
         "noDuplicateObjectKeys": "error",
+        "noEmptyObjectKeys": "off",
         "noQuickfixBiome": "info",
-        "useBiomeIgnoreFolder": "warn"
+        "noUntrustedLicenses": "off",
+        "useBiomeIgnoreFolder": "warn",
+        "useRequiredScripts": "off"
       },
       "nursery": {
-        "noEmptyObjectKeys": "off",
-        "noTopLevelLiterals": "off",
-        "noUntrustedLicenses": "off",
-        "useRequiredScripts": "off"
+        "noJsonUnsafeValues": "off",
+        "noRestrictedDependencies": "off",
+        "useConsistentObjectKeys": "off",
+        "useConsistentUnicodeBom": "off",
+        "usePackageJsonCpu": "off",
+        "usePackageJsonEngines": "off",
+        "usePackageJsonValidCpu": "off",
+        "usePackageJsonValidEngines": "off",
+        "usePackageJsonValidLicense": "off"
       }
     }
   }

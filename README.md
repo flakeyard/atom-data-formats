@@ -17,7 +17,7 @@ flakeyard's own repositories use it, in the form of [FY-0016][fy-0016]:
 ```nix
 {
   inputs = {
-    nixpkgs.url = "git+https://github.com/NixOS/nixpkgs?ref=nixos-26.05&rev=<commit>&shallow=1";
+    nixpkgs.url = "git+https://github.com/NixOS/nixpkgs?ref=nixos-26.11&rev=<commit>&shallow=1";
     flake-parts = {
       url = "git+https://github.com/hercules-ci/flake-parts?ref=main&rev=<commit>&shallow=1";
       inputs.nixpkgs-lib.follows = "nixpkgs";
@@ -248,9 +248,9 @@ Supported systems are `x86_64-linux` and `aarch64-linux`.
 The oldest supported revisions are those the tests run with: treefmt-nix
 `0d6d739a833ba9a9c93034862e4a7b061a062a1c`, git-hooks.nix
 `204b6977e00caac19e2313015a598543ca7be150`, flake-parts
-`ea2630b7470978622c7689a1ff75d2b389175399` and nixpkgs `nixos-26.05` at
-`ac588ef1c914865dad517b337ea0eb9694a4021c`, with prettier 3.8.3, taplo 0.10.0,
-yamllint 1.37.1, biome 2.4.15 and check-jsonschema 0.37.2.
+`ea2630b7470978622c7689a1ff75d2b389175399` and nixpkgs `nixos-26.11` at
+`3fa8acbc070dd90e4fca0ddf94ed5d7a891c889b`, with prettier 3.9.10, taplo 0.10.0,
+yamllint 1.38.0, biome 2.6.8 and check-jsonschema 0.39.0.
 
 ## Public API
 
