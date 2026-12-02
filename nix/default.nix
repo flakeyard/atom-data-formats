@@ -45,6 +45,6 @@ in
       inherit (shared) domain;
       inherit warning;
     })
-    (import ./shell.nix { inherit warning; })
+    (import ./shell.nix { inherit configs warning; })
   ];
 }
