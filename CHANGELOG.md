@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.3.0](https://github.com/flakeyard/atom-data-formats/compare/v0.2.2...v0.3.0) (2026-12-02)
+
+
+### Features
+
+* expose tool config paths for FY-0044 ([#50](https://github.com/flakeyard/atom-data-formats/issues/50)) ([2857dd5](https://github.com/flakeyard/atom-data-formats/commit/2857dd5294ba5d7a14554950704aa916636d5113))
+
 ## [0.2.2](https://github.com/flakeyard/atom-data-formats/compare/v0.2.1...v0.2.2) (2026-12-02)
 
 
