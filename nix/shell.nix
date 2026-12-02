@@ -1,6 +1,7 @@
 # devShells.flakeyard-data-formats: the tools of the domain for people
-# (FY-0017); atom-workspace joins it into devShells.default.
-{ warning }:
+# (FY-0017); atom-workspace joins it into devShells.default and reads
+# passthru.flakeyard.toolConfigs (FY-0044).
+{ configs, warning }:
 {
   _file = ./shell.nix;
 
@@ -20,6 +21,8 @@
             hooks.flakeyard-biome-lint.package
             hooks.flakeyard-schema-github-actions.package
           ];
+          passthru.flakeyard.toolConfigs =
+            configs.prettier.paths ++ configs.taplo.paths ++ configs.yamllint.paths ++ configs.biome.paths;
         }
       );
     };

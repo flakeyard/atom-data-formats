@@ -54,6 +54,37 @@
           && hooks.flakeyard-biome-lint.package == pkgs.biome
           && hooks.flakeyard-taplo-lint.package == pkgs.taplo
           && hooks.flakeyard-schema-renovate.package == pkgs.check-jsonschema;
+        "devShells.flakeyard-data-formats exports toolConfigs" =
+          flake.devShells.${system}.flakeyard-data-formats.passthru.flakeyard.toolConfigs == [
+            ".prettierrc"
+            ".prettierrc.json"
+            ".prettierrc.json5"
+            ".prettierrc.yaml"
+            ".prettierrc.yml"
+            ".prettierrc.toml"
+            ".prettierrc.js"
+            ".prettierrc.cjs"
+            ".prettierrc.mjs"
+            ".prettierrc.ts"
+            ".prettierrc.cts"
+            ".prettierrc.mts"
+            "prettier.config.js"
+            "prettier.config.cjs"
+            "prettier.config.mjs"
+            "prettier.config.ts"
+            "prettier.config.cts"
+            "prettier.config.mts"
+            ".prettierignore"
+            ".taplo.toml"
+            "taplo.toml"
+            ".yamllint"
+            ".yamllint.yaml"
+            ".yamllint.yml"
+            "biome.json"
+            "biome.jsonc"
+            ".biome.json"
+            ".biome.jsonc"
+          ];
       };
     }
   );
