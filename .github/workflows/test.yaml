@@ -51,7 +51,7 @@ jobs:
         "test-ignores-gitignore","test-markdown","test-markdown-format",
         "test-nested","test-next-major","test-not-excluded",
         "test-prettier-options","test-tool-configs","test-workspace","text",
-        "treefmt","workflows"]
+        "treefmt","workflows","workspace-tool-configs"]
       # Weekly, the apps that need the network: the links of the Markdown files
       # and the online audits of the workflows.
       apps: ${{ github.event_name == 'schedule' && '["markdown-links","workflows-online"]' || '[]' }}
@@ -64,5 +64,3 @@ jobs:
                  "flake-parts": "github:hercules-ci/flake-parts/main"}'
             || '{}' }}
       renovate-presets: '["flakeyard/renovate-config"]'
-      # The default configurations of the atoms apply (FY-0037).
-      forbid-tool-configs: true
