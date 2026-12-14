@@ -12,7 +12,7 @@
       inputs.nixpkgs.follows = "nixpkgs";
     };
     git-hooks = {
-      url = "git+https://github.com/cachix/git-hooks.nix?ref=master&rev=26f3f17f0d64137a569aa30ad953a59ab6662be2&shallow=1";
+      url = "git+https://github.com/cachix/git-hooks.nix?ref=master&rev=98ad280009bf252197b1ea9f47830b1792c48659&shallow=1";
       inputs.nixpkgs.follows = "nixpkgs";
     };
     atom-markdown = {
